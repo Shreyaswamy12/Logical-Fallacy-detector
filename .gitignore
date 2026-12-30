@@ -1,0 +1,22 @@
+
+Shreya Swamy <shreyaswamy1212@gmail.com>
+22:24 (0 minutes ago)
+to me
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# IDE
+.vscode/
+
+# Generated knowledge-base cache
+knowledge_base/processed_documents/chunks.jsonl

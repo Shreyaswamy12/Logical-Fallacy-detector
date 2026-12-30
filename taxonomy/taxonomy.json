@@ -1,0 +1,457 @@
+﻿
+{
+  "version": "0.2.0",
+  "status": "starter_taxonomy_requires_scholarly_review",
+  "frameworks": [
+    {
+      "id": "aristotelian_logic",
+      "name": "Aristotelian logic",
+      "focus": "Sophistical Refutations"
+    },
+    {
+      "id": "nyaya",
+      "name": "Classical Nyaya",
+      "focus": "Nyaya Sutra 1.2.4-1.2.9"
+    },
+    {
+      "id": "buddhist_logic",
+      "name": "Buddhist logic",
+      "focus": "Dignaga and Dharmakirti"
+    },
+    {
+      "id": "modern_informal_logic",
+      "name": "Modern informal logic",
+      "focus": "Contemporary argumentation theory"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "ARI-EQUIVOCATION",
+      "framework": "aristotelian_logic",
+      "term": "Equivocation",
+      "class": "language_dependent",
+      "definition": "An apparent inference that depends on using an expression in more than one sense.",
+      "diagnostic_questions": [
+        "Does a key term change meaning between premises and conclusion?",
+        "Does the inference depend on treating the different meanings as identical?"
+      ],
+      "caution": "A word having multiple meanings is not sufficient. The shift must affect the reasoning.",
+      "source_anchor": "Aristotle, Sophistical Refutations, language-dependent fallacies."
+    },
+    {
+      "id": "ARI-AMPHIBOLY",
+      "framework": "aristotelian_logic",
+      "term": "Amphiboly",
+      "class": "language_dependent",
+      "definition": "An apparent inference arising from ambiguity in grammatical construction or syntax.",
+      "diagnostic_questions": [
+        "Can the sentence be parsed in materially different ways?",
+        "Does the inference rely on switching between those readings?"
+      ],
+      "caution": "Syntactic ambiguity alone is not enough to establish a fallacy.",
+      "source_anchor": "Aristotle, Sophistical Refutations."
+    },
+    {
+      "id": "ARI-COMPOSITION",
+      "framework": "aristotelian_logic",
+      "term": "Composition",
+      "class": "language_dependent",
+      "definition": "A deceptive shift between a combined reading and a separate reading of an expression.",
+      "diagnostic_questions": [
+        "Is a property transferred from separate elements to their combination without justification?",
+        "Does the reasoning depend on a shift between combined and separate senses?"
+      ],
+      "caution": "Some properties genuinely apply to a whole."
+    },
+    {
+      "id": "ARI-DIVISION",
+      "framework": "aristotelian_logic",
+      "term": "Division",
+      "class": "language_dependent",
+      "definition": "A deceptive shift from what is true of a whole or combined expression to what is claimed of its separate parts.",
+      "diagnostic_questions": [
+        "Is a whole-level property assigned to each individual part?",
+        "Does the reasoning switch from collective to distributive meaning?"
+      ],
+      "caution": "Not every whole-to-part inference is invalid."
+    },
+    {
+      "id": "ARI-ACCENT",
+      "framework": "aristotelian_logic",
+      "term": "Accent",
+      "class": "language_dependent",
+      "definition": "An apparent inference arising from a change in accent, stress or emphasis that changes the interpretation of an expression.",
+      "diagnostic_questions": [
+        "Does emphasis alter the apparent meaning?",
+        "Does the inference rely on that altered reading?"
+      ],
+      "caution": "Historical Greek examples require specialist interpretation."
+    },
+    {
+      "id": "ARI-FIGURE-OF-SPEECH",
+      "framework": "aristotelian_logic",
+      "term": "Figure of speech",
+      "class": "language_dependent",
+      "definition": "An apparent inference arising from treating similar grammatical forms as though they signified the same thing.",
+      "diagnostic_questions": [
+        "Does grammatical similarity conceal a difference in meaning or predication?",
+        "Does the argument infer semantic identity from grammatical resemblance?"
+      ],
+      "caution": "Similar grammatical form alone does not establish the fallacy."
+    },
+    {
+      "id": "ARI-ACCIDENT",
+      "framework": "aristotelian_logic",
+      "term": "Accident",
+      "class": "not_language_dependent",
+      "definition": "An apparent inference that fails to respect the qualification under which a predicate applies.",
+      "diagnostic_questions": [
+        "Is a statement true only under a particular qualification?",
+        "Is that qualification dropped in the conclusion?"
+      ],
+      "caution": "Use Aristotle's technical account rather than treating every generalization as accident."
+    },
+    {
+      "id": "ARI-CONVERSE-ACCIDENT",
+      "framework": "aristotelian_logic",
+      "term": "Converse accident",
+      "class": "not_language_dependent",
+      "definition": "An apparent inference that reverses the direction between a general claim and a particular or exceptional case.",
+      "diagnostic_questions": [
+        "Is a general relation inferred from a special case?",
+        "Has the direction of the inference been reversed?"
+      ],
+      "caution": "The technical Aristotelian scope requires interpretation in context."
+    },
+    {
+      "id": "ARI-IGNORANCE-OF-REFUTATION",
+      "framework": "aristotelian_logic",
+      "term": "Ignorance of refutation",
+      "class": "not_language_dependent",
+      "definition": "An apparent refutation that does not satisfy the conditions of a genuine refutation.",
+      "diagnostic_questions": [
+        "Does the alleged refutation actually contradict the opponent's thesis?",
+        "Are relevant terms or qualifications being changed?"
+      ],
+      "caution": "This is a technical account of refutation, not simply misunderstanding an opponent."
+    },
+    {
+      "id": "ARI-CONSEQUENT",
+      "framework": "aristotelian_logic",
+      "term": "Consequent",
+      "class": "not_language_dependent",
+      "definition": "An apparent inference that treats a consequence as though its converse were established.",
+      "diagnostic_questions": [
+        "Does A imply B, but the argument infer A from B?",
+        "Could B occur without A?"
+      ],
+      "caution": "A converse may be valid if independently established."
+    },
+    {
+      "id": "ARI-BEGGING-QUESTION",
+      "framework": "aristotelian_logic",
+      "term": "Begging the question",
+      "class": "not_language_dependent",
+      "definition": "An argument that assumes, directly or indirectly, what it is supposed to establish.",
+      "diagnostic_questions": [
+        "Is the conclusion presupposed by a premise?",
+        "Is independent support supplied?"
+      ],
+      "caution": "Shared vocabulary does not automatically establish circularity."
+    },
+    {
+      "id": "ARI-FALSE-CAUSE",
+      "framework": "aristotelian_logic",
+      "term": "False cause",
+      "class": "not_language_dependent",
+      "definition": "An apparent inference that treats something as a cause without establishing that it is the relevant cause.",
+      "diagnostic_questions": [
+        "Is the proposed cause independently supported?",
+        "Are alternative causes considered?"
+      ],
+      "caution": "Do not automatically equate this technical treatment with every modern causal fallacy."
+    },
+    {
+      "id": "ARI-MANY-QUESTIONS",
+      "framework": "aristotelian_logic",
+      "term": "Many questions",
+      "class": "not_language_dependent",
+      "definition": "A question improperly combines multiple questions so that a direct answer may be misleading.",
+      "diagnostic_questions": [
+        "Does the question contain multiple propositions requiring separate answers?",
+        "Does either answer concede an unstated assumption?"
+      ],
+      "caution": "Not every compound question is improper."
+    },
+
+    {
+      "id": "NYA-SAVYABHICARA",
+      "framework": "nyaya",
+      "term": "Savyabhicara",
+      "english_gloss": "Irregular or inconclusive reason",
+      "definition": "A reason that fails to establish the probandum because the required invariable relation is not demonstrated.",
+      "diagnostic_questions": [
+        "Does the proposed reason occur in cases where the probandum is absent?",
+        "Has the required pervasion been established?"
+      ],
+      "caution": "Subtypes and translations vary across Nyaya texts and commentators.",
+      "source_anchor": "Nyaya Sutra 1.2.4-1.2.5."
+    },
+    {
+      "id": "NYA-VIRUDDHA",
+      "framework": "nyaya",
+      "term": "Viruddha",
+      "english_gloss": "Contradictory reason",
+      "definition": "A reason that establishes the opposite of the proposition it is intended to establish.",
+      "diagnostic_questions": [
+        "Does the reason establish the negation or contrary of the sadhya?",
+        "What does the reason actually establish?"
+      ],
+      "caution": "Do not automatically equate this with every modern contradiction.",
+      "source_anchor": "Nyaya Sutra 1.2.4 and its following definitions."
+    },
+    {
+      "id": "NYA-PRAKARANASAMA",
+      "framework": "nyaya",
+      "term": "Prakaranasama",
+      "english_gloss": "Reason that leaves the issue unresolved",
+      "definition": "A reason that fails to settle the matter under examination because the issue remains counterbalanced or inconclusive.",
+      "diagnostic_questions": [
+        "Does the reason leave the disputed issue undecided?",
+        "Is there an opposing reason that prevents the intended conclusion?"
+      ],
+      "caution": "Technical interpretation varies across translations and commentators."
+    },
+    {
+      "id": "NYA-SADHYASAMA",
+      "framework": "nyaya",
+      "term": "Sadhyasama",
+      "english_gloss": "Reason requiring establishment",
+      "definition": "A reason that itself requires establishment in a way that parallels the proposition it is supposed to prove.",
+      "diagnostic_questions": [
+        "Is the proposed hetu itself unestablished?",
+        "Does the reason require the very kind of proof it is supposed to provide?"
+      ],
+      "caution": "Do not equate mechanically with every unsupported premise."
+    },
+    {
+      "id": "NYA-KALATITA",
+      "framework": "nyaya",
+      "term": "Kalatita",
+      "english_gloss": "Time-defeated reason",
+      "definition": "A reason defeated or rendered ineffective by relevant temporal conditions.",
+      "diagnostic_questions": [
+        "Has the relevant condition changed or ceased to hold?",
+        "Does the temporal context defeat the proposed inference?"
+      ],
+      "caution": "Translation and technical scope require specialist verification."
+    },
+
+    {
+      "id": "BUD-TRAIRUPYA",
+      "framework": "buddhist_logic",
+      "term": "Trairupya",
+      "english_gloss": "Three characteristics of a valid reason",
+      "definition": "A reason is assessed through its presence in the subject, presence in relevant similar cases and absence in relevant dissimilar cases, in the applicable Buddhist inference theory.",
+      "diagnostic_questions": [
+        "Is the reason present in the subject (paksha)?",
+        "Is it present in relevant similar cases (sapaksha)?",
+        "Is it absent from relevant dissimilar cases (vipaksha)?"
+      ],
+      "caution": "Formulations differ across Dignaga, Dharmakirti and later commentators. This is not itself a modern fallacy label.",
+      "source_anchor": "Dignaga and Dharmakirti's traditions of inference."
+    },
+    {
+      "id": "BUD-ASIDDHA",
+      "framework": "buddhist_logic",
+      "term": "Asiddha",
+      "english_gloss": "Unestablished reason",
+      "definition": "A reason that is not established in the subject or does not satisfy the required inferential role.",
+      "diagnostic_questions": [
+        "Is the hetu established as a property of the paksha?",
+        "Does the inference rely on an unestablished reason?"
+      ],
+      "caution": "Use the exact classification of the selected Buddhist source; do not import a Nyaya taxonomy without qualification."
+    },
+    {
+      "id": "BUD-VIRUDDHA",
+      "framework": "buddhist_logic",
+      "term": "Viruddha",
+      "english_gloss": "Contradictory reason",
+      "definition": "A reason that supports the opposite of the intended thesis.",
+      "diagnostic_questions": [
+        "Does the reason establish the opposite property?",
+        "What is the actual relation between hetu and sadhya?"
+      ],
+      "caution": "A shared term with Nyaya does not prove identical theoretical meaning."
+    },
+    {
+      "id": "BUD-ANAIKANTIKA",
+      "framework": "buddhist_logic",
+      "term": "Anaikantika",
+      "english_gloss": "Inconclusive reason",
+      "definition": "A reason that fails to establish the thesis decisively because it is not restricted to the relevant class.",
+      "diagnostic_questions": [
+        "Does the reason occur in both similar and dissimilar cases?",
+        "Does it fail to distinguish the thesis from its absence?"
+      ],
+      "caution": "Do not assume a one-to-one equivalence with Savyabhicara."
+    },
+
+    {
+      "id": "MOD-AD-HOMINEM",
+      "framework": "modern_informal_logic",
+      "term": "Ad hominem",
+      "definition": "An attack on a person is used instead of addressing the person's argument when the personal fact is irrelevant to the claim's support.",
+      "diagnostic_questions": [
+        "Is character or motive offered instead of addressing reasons?",
+        "Is the personal information relevant to credibility or the claim?"
+      ],
+      "caution": "Conflicts of interest and credibility can sometimes be relevant."
+    },
+    {
+      "id": "MOD-STRAWMAN",
+      "framework": "modern_informal_logic",
+      "term": "Straw man",
+      "definition": "An opponent's position is distorted or weakened and the altered position is attacked.",
+      "diagnostic_questions": [
+        "Is the opponent's position represented accurately?",
+        "Does the response attack a weaker claim than the original?"
+      ],
+      "caution": "Criticising a genuine implication is not automatically a straw man."
+    },
+    {
+      "id": "MOD-FALSE-DILEMMA",
+      "framework": "modern_informal_logic",
+      "term": "False dilemma",
+      "definition": "An argument presents a restricted set of alternatives as exhaustive when relevant alternatives remain possible.",
+      "diagnostic_questions": [
+        "Are the options genuinely exhaustive?",
+        "Are mixed or additional possibilities ignored?"
+      ],
+      "caution": "A two-option choice is not fallacious when the options really are exhaustive."
+    },
+    {
+      "id": "MOD-HASTY-GENERALIZATION",
+      "framework": "modern_informal_logic",
+      "term": "Hasty generalization",
+      "definition": "A broad general claim is inferred from an insufficient or unrepresentative sample.",
+      "diagnostic_questions": [
+        "Is the sample large enough for the scope of the claim?",
+        "Is the sample representative?"
+      ],
+      "caution": "A small sample can support a limited claim."
+    },
+    {
+      "id": "MOD-CIRCULAR-REASONING",
+      "framework": "modern_informal_logic",
+      "term": "Circular reasoning",
+      "definition": "The conclusion is assumed directly or indirectly in the premises offered to support it.",
+      "diagnostic_questions": [
+        "Does a premise depend on accepting the conclusion?",
+        "Is independent support provided?"
+      ],
+      "caution": "Mutual support does not automatically establish circularity."
+    },
+    {
+      "id": "MOD-FALSE-CAUSE",
+      "framework": "modern_informal_logic",
+      "term": "False cause",
+      "definition": "A causal conclusion is drawn without adequate support, such as mistaking sequence or correlation for causation.",
+      "diagnostic_questions": [
+        "Is temporal sequence being mistaken for causation?",
+        "Are confounders and alternative explanations considered?"
+      ],
+      "caution": "Correlation can be evidence in a causal argument; it is not by itself proof of error."
+    },
+    {
+      "id": "MOD-RED-HERRING",
+      "framework": "modern_informal_logic",
+      "term": "Red herring",
+      "definition": "The discussion is diverted to an issue that does not adequately address the argument at hand.",
+      "diagnostic_questions": [
+        "Does the response address the original claim?",
+        "Is the new topic relevant to the conclusion?"
+      ],
+      "caution": "A change of topic can be legitimate when the new issue is relevant."
+    },
+    {
+      "id": "MOD-APPEAL-AUTHORITY",
+      "framework": "modern_informal_logic",
+      "term": "Appeal to unqualified authority",
+      "definition": "A claim is treated as established solely because an authority asserts it, when the authority's expertise or reliability is inadequate.",
+      "diagnostic_questions": [
+        "Is the source an expert in the relevant field?",
+        "Is the claim within that person's expertise?",
+        "Is the authority being treated as infallible?"
+      ],
+      "caution": "Expert testimony can be legitimate evidence."
+    },
+    {
+      "id": "MOD-APPEAL-IGNORANCE",
+      "framework": "modern_informal_logic",
+      "term": "Appeal to ignorance",
+      "definition": "A proposition is claimed true because it has not been disproved, or false because it has not been proved.",
+      "diagnostic_questions": [
+        "Is lack of proof being treated as proof of the opposite?",
+        "Would a reliable search have been expected to find evidence?"
+      ],
+      "caution": "Absence of evidence can be informative in some contexts."
+    },
+    {
+      "id": "MOD-POPULARITY",
+      "framework": "modern_informal_logic",
+      "term": "Appeal to popularity",
+      "definition": "A proposition is treated as true or justified merely because many people believe it.",
+      "diagnostic_questions": [
+        "Is popularity the only support offered?",
+        "Is popularity relevant to the actual claim?"
+      ],
+      "caution": "Popularity is relevant to claims about popularity or common preferences."
+    },
+    {
+      "id": "MOD-SLIPPERY-SLOPE",
+      "framework": "modern_informal_logic",
+      "term": "Slippery slope",
+      "definition": "A chain of consequences is asserted without adequate support for its intermediate links or inevitability.",
+      "diagnostic_questions": [
+        "Is each step in the chain supported?",
+        "Are safeguards or stopping points ignored?"
+      ],
+      "caution": "A well-supported chain of consequences is not fallacious."
+    },
+    {
+      "id": "MOD-LOADED-QUESTION",
+      "framework": "modern_informal_logic",
+      "term": "Loaded question",
+      "definition": "A question embeds a controversial or unsupported assumption that a direct answer may appear to concede.",
+      "diagnostic_questions": [
+        "What presupposition is embedded in the question?",
+        "Can it be answered without accepting that presupposition?"
+      ],
+      "caution": "A compound question is not automatically loaded."
+    },
+    {
+      "id": "MOD-EQUIVOCATION",
+      "framework": "modern_informal_logic",
+      "term": "Equivocation",
+      "definition": "A key term shifts meaning within an argument, making the inference appear stronger than it is.",
+      "diagnostic_questions": [
+        "Does the same word have different meanings in the premises and conclusion?",
+        "Does the inference rely on treating those meanings as identical?"
+      ],
+      "caution": "It overlaps with an Aristotelian category, but the historical framework and scope should remain distinct."
+    },
+    {
+      "id": "MOD-CHERRY-PICKING",
+      "framework": "modern_informal_logic",
+      "term": "Cherry picking",
+      "definition": "Evidence is selectively presented while relevant contrary or balancing evidence is omitted.",
+      "diagnostic_questions": [
+        "Is the evidence selection representative?",
+        "Are relevant contrary findings omitted?"
+      ],
+      "caution": "A focused argument need not mention every fact; omissions matter when they distort the evidential picture."
+    }
+  ]
+}
